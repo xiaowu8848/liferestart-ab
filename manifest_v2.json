@@ -34,14 +34,24 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "Beta_1.9.5",
-      "file_name": "downloads/dsh.ab.lr.release.Beta_1.9.5.rpk",
-      "versionCode": 64
+      "version": "Beta_1.9.6",
+      "file_name": "downloads/dsh.ab.lr.release.Beta_1.9.6.rpk",
+      "versionCode": 65
     },
     "xmrw6": {
-      "version": "Beta_1.9.5",
-      "file_name": "downloads/dsh.ab.lr.release.Beta_1.9.5.rpk",
-      "versionCode": 64
+      "version": "Beta_1.9.6",
+      "file_name": "downloads/dsh.ab.lr.release.Beta_1.9.6.rpk",
+      "versionCode": 65
+    },
+    "xmb10p": {
+      "version": "Beta_1.9.6",
+      "file_name": "downloads/dsh.ab.lr.release.Beta_1.9.6.rpk",
+      "versionCode": 65
+    },
+    "xmb9p": {
+      "version": "Beta_1.9.6",
+      "file_name": "downloads/dsh.ab.lr.release.Beta_1.9.6.rpk",
+      "versionCode": 65
     }
   },
   "ext": {}
